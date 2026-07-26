@@ -33,20 +33,23 @@
   "soforthilfe": {
     "kicker": "Tab 1",
     "title": "Wir sind für dich da",
+    "intro": "Wir sind ein gemeinnütziger Verein gemäss Art. 60 ff. ZGB. Wir arbeiten ehrenamtlich. Notburga bedeutet „Die in Not Schützende". Entsprechend helfen und unterstützen wir Schwangere und Mütter in Notsituationen.",
     "cardTitle": "Ich brauche sofort Hilfe",
-    "cardText": "Rufe uns an. Wir hören zu, geben Halt und finden mit dir den nächsten sicheren Schritt.",
+    "cardText": "Rufe uns an, wenn du in Not bist. Wir hören dir zu, geben dir Halt und finden mit dir den nächsten Schritt. Wir haben Schweigepflicht und behandeln jedes Gespräch vertraulich.",
     "helplineLabel": "Helpline:",
-    "helplineDisplay": "79 212 10 67",
+    "helplineDisplay": "079 212 10 67",
     "helplineHref": "tel:+41792121067",
     "callButton": "Jetzt anrufen",
     "flowTitle": "So läuft der erste Kontakt ab",
     "steps": [
-      "Du schreibst oder rufst an.",
+      "Du schreibst oder rufst uns an.",
       "Wir hören dir zu und fragen nur das Notwendige.",
-      "Du entscheidest, welche Hilfe du möchtest.",
-      "Wir organisieren mit dir die nächsten Schritte."
+      "Du entscheidest, welche Hilfe du annehmen möchtest.",
+      "Wir besprechen mit dir zusammen die nächsten Schritte.",
+      "Wir haben Schweigepflicht.",
+      "Dein Anruf ist unentgeltlich."
     ],
-    "privacyNote": "Hinweis: Du kannst anonym bleiben. Wir nutzen keine Tracking-Cookies ohne Einwilligung."
+    "privacyNote": ""
   },
   "angebote": {
     "kicker": "Tab 2",
@@ -55,25 +58,25 @@
     "items": [
       {
         "title": "Beratung bei ungeplanter Schwangerschaft",
-        "text": "Wir begleiten dich und helfen dir, wieder Orientierung zu finden."
+        "text": "Wir begleiten dich und helfen dir, wenn du nicht mehr weiter weißt, einen Weg zusammen mit deinem ungeborenen Kind zu gehen."
       },
       {
         "title": "Psychosoziale Unterstützung",
-        "text": "Entlastende Gespräche, Stabilisierung und stärkende Begleitung in emotional schwierigen Momenten."
+        "text": "Wir sind für dich da mit Empathie und entlastenden Gesprächen, wenn du in Not bist."
       },
       {
         "title": "Unterstützung vor und nach der Geburt",
-        "text": "Wir helfen dir bei Sorgen rund um deine Schwangerschaft - schnell, kompetent und unbürokratisch."
+        "text": "Wir helfen dir bei Sorgen rund um deine Schwangerschaft – empathisch, schnell, kompetent und unbürokratisch. Wir zeigen dir Wege auf für dich und dein ungeborenes Kind. Finanzielle Unterstützung ist möglich."
       },
       {
         "title": "Juristische Beratung",
-        "text": "Orientierung bei rechtlichen Themen wie Sorgerecht, Unterhalt oder Schutzmaßnahmen."
+        "text": "Unsere Juristin hilft dir bei rechtlichen Fragen wie Sorgerecht, Unterhalt oder Schutzmaßnahmen."
       }
     ],
     "gutZuWissenTitle": "Gut zu wissen",
     "gutZuWissen": [
       "<strong>Wie schnell?</strong> Rasch und unbürokratisch.",
-      "<strong>Für wen?</strong> Für Schwangere und Mütter vor und nach der Geburt in Not.",
+      "<strong>Für wen?</strong> Für Schwangere und Mütter und ihre Kinder. Wir helfen dir vor und nach der Geburt.",
       "<strong>Was kostet es?</strong> Unsere Hilfe ist kostenlos."
     ]
   },
@@ -81,10 +84,10 @@
     "kicker": "Tab 3",
     "title": "Spenden",
     "whyTitle": "Warum deine Hilfe wirkt",
-    "whyText": "Wir arbeiten ehrenamtlich, kompetent und mit viel Herz. Jede Unterstützung hilft unmittelbar Frauen und Kindern in schwierigen Lebenssituationen.",
+    "whyText": "Wir arbeiten ehrenamtlich, kompetent und mit viel Herz. Deine finanzielle Unterstützung kommt unmittelbar Schwangeren, Müttern und Kindern in schwierigen Lebenssituationen zugute.",
+    "directImpact": "Ihre Spende wirkt direkt: Jeder Beitrag fließt vollständig in die Unterstützung von schwangeren Frauen, Müttern und ihren Kindern in akuten Notsituationen."
     "points": [
-      "<strong>Ihre Spende wirkt direkt:</strong> Jeder Beitrag fließt vollständig in die Unterstützung von schwangeren Frauen, Müttern und ihren Kindern in akuten Notsituationen.",
-      "<strong>Unsere Haltung:</strong> Wir arbeiten lebensbejahend und begleiten Frauen auf ihrem Weg.",
+      "<strong>Unsere Haltung:</strong> Wir arbeiten lebensbejahend und ehrenamtlich.",
       "<strong>Wir unterstützen keine Abtreibung.</strong>"
     ],
     "mitwirkenTitle": "Unterstützen und mitwirken",
