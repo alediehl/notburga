@@ -1,0 +1,6 @@
+# Word documents
+*.docx
+*.doc
+
+# PDF files
+*.pdf
