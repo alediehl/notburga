@@ -33,10 +33,10 @@
   "soforthilfe": {
     "kicker": "Tab 1",
     "title": "Wir sind für dich da",
-    "intro": "Wir sind ein gemeinnütziger Verein gemäss Art. 60 ff. ZGB. Wir arbeiten ehrenamtlich. Notburga bedeutet „Die in Not Schützende". Entsprechend helfen und unterstützen wir Schwangere und Mütter in Notsituationen.",
+    "intro": "Wir sind ein gemeinnütziger Verein gemäss Art. 60 ff. ZGB. Wir arbeiten ehrenamtlich. Notburga bedeutet „Die in Not Schützende“. Entsprechend helfen und unterstützen wir Schwangere und Mütter in Notsituationen.",
     "cardTitle": "Ich brauche sofort Hilfe",
-    "cardText": "Rufe uns an, wenn du in Not bist. Wir hören dir zu, geben dir Halt und finden mit dir den nächsten Schritt. Wir haben Schweigepflicht und behandeln jedes Gespräch vertraulich.",
-    "helplineLabel": "Helpline:",
+    "cardText": "Rufe uns an, wenn du in Not bist. Wir hören dir zu, geben dir Halt und finden mit dir den nächsten sicheren Schritt. Wir haben Schweigepflicht und behandeln jedes Gespräch vertraulich.",
+    "helplineLabel": "Unsere Helpline:",
     "helplineDisplay": "079 212 10 67",
     "helplineHref": "tel:+41792121067",
     "callButton": "Jetzt anrufen",
@@ -85,7 +85,7 @@
     "title": "Spenden",
     "whyTitle": "Warum deine Hilfe wirkt",
     "whyText": "Wir arbeiten ehrenamtlich, kompetent und mit viel Herz. Deine finanzielle Unterstützung kommt unmittelbar Schwangeren, Müttern und Kindern in schwierigen Lebenssituationen zugute.",
-    "directImpact": "Ihre Spende wirkt direkt: Jeder Beitrag fließt vollständig in die Unterstützung von schwangeren Frauen, Müttern und ihren Kindern in akuten Notsituationen."
+    "directImpact": "Ihre Spende wirkt direkt: Jeder Beitrag fließt vollständig in die Unterstützung von schwangeren Frauen, Müttern und ihren Kindern in akuten Notsituationen.",
     "points": [
       "<strong>Unsere Haltung:</strong> Wir arbeiten lebensbejahend und ehrenamtlich.",
       "<strong>Wir unterstützen keine Abtreibung.</strong>"
@@ -99,6 +99,7 @@
       "recipientLabel": "Zahlbar an:",
       "recipientLines": [
         "Notburga",
+        "Gemeinnütziger Verein",
         "Schaffhauserstrasse 281",
         "8057 Zurich"
       ]
